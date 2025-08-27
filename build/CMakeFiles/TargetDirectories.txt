@@ -1,0 +1,3 @@
+/home/darsh/Documents/Uni/aa/aa_square_matrix_multiplication/build/CMakeFiles/matmul.dir
+/home/darsh/Documents/Uni/aa/aa_square_matrix_multiplication/build/CMakeFiles/edit_cache.dir
+/home/darsh/Documents/Uni/aa/aa_square_matrix_multiplication/build/CMakeFiles/rebuild_cache.dir

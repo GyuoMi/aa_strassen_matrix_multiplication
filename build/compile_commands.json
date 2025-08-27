@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/darsh/Documents/Uni/aa/aa_square_matrix_multiplication/build",
+  "command": "/usr/bin/c++    -o CMakeFiles/matmul.dir/matrix_multiplication.cpp.o -c /home/darsh/Documents/Uni/aa/aa_square_matrix_multiplication/matrix_multiplication.cpp",
+  "file": "/home/darsh/Documents/Uni/aa/aa_square_matrix_multiplication/matrix_multiplication.cpp",
+  "output": "CMakeFiles/matmul.dir/matrix_multiplication.cpp.o"
+}
+]
